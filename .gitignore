@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Environment
+.env
+*.env
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary
+*.tmp
+.cache/
+
+# Kubernetes secrets (if generated locally)
+k8s/secret.yaml
+
+# SBOM reports (if stored locally)
+reports/
+*.json
+!examples/*.json
